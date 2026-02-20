@@ -134,4 +134,8 @@ Acesse a documentação interativa (Swagger UI):
 http://localhost:8000/docs
 ```
 
+## Acesse a aplicação na web via Render
+
+https://deep-learning-techchallenge4-fiap.onrender.com/
+
 ---
