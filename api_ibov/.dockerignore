@@ -1,0 +1,7 @@
+# Ignorar arquivos do git e notebooks
+.git
+*.ipynb
+__pycache__
+*.png
+*.jpg
+README.md
